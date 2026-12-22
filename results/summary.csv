@@ -1,0 +1,12 @@
+measure,value
+workers,5028485.0
+cell pairs,1074676.0
+workers from another state,40851.0
+median miles (straight line),13.6
+share over 25 miles,0.3223
+share over 50 miles,0.1709
+share over 100 miles,0.0883
+share over 200 miles,0.0495
+share of cell pairs that hold 50% of workers,0.0448
+share of cell pairs that hold 90% of workers,0.5321
+share of cell pairs with one worker,0.5397

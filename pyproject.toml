@@ -1,0 +1,21 @@
+[project]
+name = "origin-destination-flows-python"
+version = "0.1.0"
+description = "Origin-destination and commuting flow data in Python: LODES flows between census blocks rolled up to H3, desire lines and commute sheds."
+requires-python = ">=3.10"
+license = "Apache-2.0"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 190
+indent-width = 2
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["od_flows"]
