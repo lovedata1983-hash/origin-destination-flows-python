@@ -114,3 +114,5 @@ The code is under the Apache License 2.0. The sample comes from US government da
 - [H3 documentation](https://h3geo.org/docs/)
 - [TomTom O/D Analysis documentation](https://docs.tomtom.com/od-analysis/documentation/v1/product-information/introduction?utm_source=github&utm_medium=referral&utm_content=origin-destination-flows-python)
 - [awesome-traffic-data: where to get traffic, crash and flow data](https://github.com/lovedata1983-hash/awesome-traffic-data)
+- [drive-time-trade-areas: trade areas in minutes, with the residents and jobs inside](https://github.com/lovedata1983-hash/drive-time-trade-areas)
+- [TomTom example notebooks for traffic and map data](https://github.com/tomtom-international/tomtom-data-examples)
